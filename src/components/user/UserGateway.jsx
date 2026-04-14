@@ -27,6 +27,7 @@ const UserGateway = () => {
   return (
     <div>
       <h4>User Gateway</h4>
+      <p>Welcome {user.name}</p>
 
       {/* 👇 UI changes based on user */}
       {user.status === "suspended" ? (
@@ -34,7 +35,7 @@ const UserGateway = () => {
       ) : user.role === "admin" ? (
         <AdminPanel user={user} />
       ) : (
-        <p>Welcome {user.name}</p>)}
+        <p>Admin - {user.name}</p>)}
         <h2>Welcome, {user.name}! Year: {new Date().getFullYear()}</h2>
 
       {/* 👇 Controls to switch users */}

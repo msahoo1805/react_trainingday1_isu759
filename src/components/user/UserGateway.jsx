@@ -6,6 +6,7 @@ const UserGateway = () => {
     { name: "Alex", role: "admin", status: "active" },
     { name: "Sam", role: "user", status: "active" },
     { name: "Jordan", role: "user", status: "suspended" },
+    { name: "Monali", role: "admin", status: "active" },
     { name: "Taylor", role: "admin", status: "suspended" },
   ];
 
@@ -33,8 +34,8 @@ const UserGateway = () => {
       ) : user.role === "admin" ? (
         <AdminPanel user={user} />
       ) : (
-        <p>Welcome {user.name}</p>
-      )}
+        <p>Welcome {user.name}</p>)}
+        <h2>Welcome, {user.name}! Year: {new Date().getFullYear()}</h2>
 
       {/* 👇 Controls to switch users */}
       <div style={{ marginTop: "20px" }}>
